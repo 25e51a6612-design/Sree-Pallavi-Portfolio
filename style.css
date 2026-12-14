@@ -1,0 +1,170 @@
+```css
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8f5ff;
+    color: #393047;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #e6dcff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav h2 {
+    color: #7952b3;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #393047;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #9565d8;
+}
+
+/* Home Section */
+#home {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #eee5ff, #d9c5ff);
+    padding: 30px;
+}
+
+#home h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+#home span {
+    color: #8957c7;
+}
+
+#home h3 {
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+#home p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #8957c7;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #603b99;
+    transform: translateY(-3px);
+}
+
+/* Common Sections */
+section:not(#home) {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+section h1 {
+    color: #7952b3;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* Skills */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.cards div {
+    background: white;
+    padding: 25px 40px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #d8c9ed;
+    transition: 0.3s;
+}
+
+.cards div:hover {
+    transform: translateY(-8px);
+    background: #e9ddff;
+}
+
+/* Project Card */
+.project-card {
+    background: white;
+    padding: 30px;
+    max-width: 600px;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #d8c9ed;
+}
+
+.project-card h3 {
+    color: #8957c7;
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background: #d9c5ff;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+
+    #home h3 {
+        font-size: 20px;
+    }
+}
+```
